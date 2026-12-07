@@ -69,7 +69,7 @@ Brian Armstrong's November 7 [post](https://x.com/brian_armstrong/status/2119150
 ## Pull requests
 
 <!-- auto:physics-prs -->
-84 PRs to 14 repositories: 35 merged, 43 open, 6 closed. The table is in [fixing-research-software](https://github.com/rpinho/fixing-research-software#physics-and-astronomy).
+84 PRs to 14 repositories: 36 merged, 42 open, 6 closed. The table is in [fixing-research-software](https://github.com/rpinho/fixing-research-software#physics-and-astronomy).
 <!-- /auto -->
 
 ## Not here
